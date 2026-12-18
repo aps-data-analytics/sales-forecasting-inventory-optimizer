@@ -1,0 +1,31 @@
+{
+  "data_type": "SYNTHETIC",
+  "orders": 52134,
+  "customers": 12232,
+  "net_revenue_inr": 143488373.36999997,
+  "gross_margin_pct": 0.3594415102679201,
+  "aov_net_inr": 2752.2993319139136,
+  "return_rate_pct": 0.040664441631181186,
+  "repeat_customer_rate_pct": 0.7560497056899934,
+  "best_backtest_model": "Trend + Fourier Ridge",
+  "best_model_wape_pct": 0.13685153788347382,
+  "best_model_mae_units_per_sku_week": 8.6231820801928,
+  "best_model_bias_pct": -0.015776086163015988,
+  "forecast_8w_units": 6423.422427721535,
+  "anomaly_detection": {
+    "injected_events": 6,
+    "detected_anomalies": 16,
+    "true_positives": 4,
+    "false_positives": 12,
+    "false_negatives": 2,
+    "precision": 0.25,
+    "recall": 0.6666666666666666
+  },
+  "high_stockout_risk_skus": 1,
+  "order_now_skus": 2,
+  "recommended_order_value_inr": 888070.5,
+  "top_category": "Electronics",
+  "top_category_revenue_share_pct": 0.4326463978368535,
+  "top_channel": "Online Store",
+  "top_channel_revenue_share_pct": 0.5317070687202536
+}

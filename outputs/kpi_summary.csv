@@ -1,0 +1,2 @@
+data_type,period_start,period_end,orders,customers,units_sold_net,gross_revenue_inr,net_revenue_inr,gross_profit_inr,gross_margin_pct,aov_net_inr,return_rate_pct,repeat_customer_rate_pct,avg_discount_pct
+SYNTHETIC,2024-01-01,2025-12-31,52134,12232,66595,164927074.73,143488373.36999997,51575677.629999995,0.3594415102679201,2752.2993319139136,0.040664441631181186,0.7560497056899934,0.09261887827521387
